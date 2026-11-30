@@ -1,0 +1,114 @@
+{
+    "$help": "https://aka.ms/terminal-documentation",
+    "$schema": "https://aka.ms/terminal-profiles-schema",
+    "actions": [],
+    "copyFormatting": "none",
+    "copyOnSelect": false,
+    "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+    "keybindings":
+    [
+        { "id": "Terminal.CopyToClipboard", "keys": "ctrl+c" },
+        { "id": null, "keys": "ctrl+v" },
+        { "id": "Terminal.DuplicatePaneAuto", "keys": "alt+shift+d" }
+    ],
+    "launchMode": "maximized",
+    "newTabMenu":
+    [
+        { "type": "remainingProfiles" }
+    ],
+    "profiles":
+    {
+        "defaults":
+        {
+            "colorScheme": "Kanagawa Dragon",
+            "cursorShape": "filledBox",
+            "font":
+            {
+                "face": "JetBrainsMono Nerd Font Mono",
+                "size": 10
+            },
+            "opacity": 100,
+            "padding": "8",
+            "scrollbarState": "hidden",
+            "useAcrylic": false
+        },
+        "list":
+        [
+            {
+                "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "hidden": false,
+                "name": "Windows PowerShell"
+            },
+            {
+                "commandline": "%SystemRoot%\\System32\\cmd.exe",
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "hidden": false,
+                "name": "Command Prompt"
+            },
+            {
+                "guid": "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
+                "hidden": false,
+                "name": "Azure Cloud Shell",
+                "source": "Windows.Terminal.Azure"
+            },
+            {
+                "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+                "hidden": false,
+                "name": "PowerShell",
+                "source": "Windows.Terminal.PowershellCore"
+            }
+        ]
+    },
+    "schemes":
+    [
+        {
+            "name": "Kanagawa Dragon",
+            "background": "#181616",
+            "foreground": "#C5C9C5",
+            "cursorColor": "#C8C093",
+            "selectionBackground": "#2D4F67",
+            "black": "#0D0C0C",
+            "red": "#C4746E",
+            "green": "#8A9A7B",
+            "yellow": "#C4B28A",
+            "blue": "#8BA4B0",
+            "purple": "#A292A3",
+            "cyan": "#8EA4A2",
+            "white": "#C8C093",
+            "brightBlack": "#A6A69C",
+            "brightRed": "#E46876",
+            "brightGreen": "#87A987",
+            "brightYellow": "#E6C384",
+            "brightBlue": "#7FB4CA",
+            "brightPurple": "#938AA9",
+            "brightCyan": "#7AA89F",
+            "brightWhite": "#C5C9C5"
+        }
+    ],
+    "theme": "Kanagawa Dragon",
+    "themes":
+    [
+        {
+            "name": "Kanagawa Dragon",
+            "tab":
+            {
+                "background": "#181616FF",
+                "unfocusedBackground": "#181616FF",
+                "iconStyle": "default",
+                "showCloseButton": "hover"
+            },
+            "tabRow":
+            {
+                "background": "#12120FFF",
+                "unfocusedBackground": "#12120FFF"
+            },
+            "window":
+            {
+                "applicationTheme": "dark",
+                "useMica": false
+            }
+        }
+    ],
+    "useAcrylicInTabRow": false
+}
